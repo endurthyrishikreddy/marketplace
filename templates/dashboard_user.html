@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>User Dashboard</h2>
+<p>Welcome, {{ user.email }} (id={{ user.id }})</p>
+<p>Full name: {{ user.full_name }}</p>
+<h3>API Endpoints (use Authorization header or cookie):</h3>
+<ul>
+  <li><a href="/users/me">GET /users/me</a> - Your profile</li>
+  <li><a href="/users/me/addresses">GET /users/me/addresses</a> - Your addresses</li>
+</ul>
+{% endblock %}

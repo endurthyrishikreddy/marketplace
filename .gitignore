@@ -1,0 +1,43 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Application/IDE files
+.vscode/
+.idea/
+*.suo
+
+# Compiled code and build artifacts
+*.o
+*.pyc
+*.class
+build/
+bin/
+
+# Dependency caches
+node_modules/
+vendor/
+
+# Sensitive data
+.env
+
+# Runtime files
+*.log
+*.tmp
+
+.venv/
+__pycache__/
+*.egg-info/
+dist/       
+
+# Database files
+*.db            
+*.sqlite
+*.sqlite3           
+*.db-journal
+*.db-shm
+
+# OS generated files
+.DS_Store
+
+    

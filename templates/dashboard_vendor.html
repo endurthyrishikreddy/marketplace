@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Vendor Dashboard</h2>
+<p>Welcome, {{ user.email }} (id={{ user.id }})</p>
+<p>Business: {{ user.business_name }}</p>
+<h3>API Endpoints (use Authorization header or cookie):</h3>
+<ul>
+  <li><a href="/vendors/me">GET /vendors/me</a> - Your profile</li>
+  <li><a href="/vendors/me/analytics">GET /vendors/me/analytics</a> - Your analytics</li>
+</ul>
+{% endblock %}
